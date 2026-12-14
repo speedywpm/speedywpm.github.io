@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://speedywpm.github.io/sitemap.xml

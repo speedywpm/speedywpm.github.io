@@ -1,0 +1,21 @@
+{
+  "draft": true,
+  "slug": "my-extension",
+  "name": "My Extension",
+  "tagline": "One line about what it does",
+  "summary": "One or two sentences, used in cards and search results.",
+  "accent": "#2e90fa",
+  "version": "1.0.0",
+  "browsers": ["Microsoft Edge"],
+  "platforms": ["Windows", "macOS", "Linux"],
+  "store": { "label": "Get it for Microsoft Edge", "url": "" },
+  "youtube": "",
+  "intro": "A short paragraph that explains the problem and how the extension solves it.",
+  "features": [
+    { "icon": "zap", "title": "Feature", "text": "What it does for the user." }
+  ],
+  "screenshots": [],
+  "shortcuts": [],
+  "privacy": ["Collects nothing."],
+  "faq": []
+}

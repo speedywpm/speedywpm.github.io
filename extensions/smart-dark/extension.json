@@ -1,0 +1,43 @@
+{
+  "slug": "smart-dark",
+  "name": "Smart Dark",
+  "tagline": "Dark mode that stays readable",
+  "summary": "Comfortable, readable dark mode for old and new websites. Re-colours every element by its role instead of inverting the page.",
+  "accent": "#7f56d9",
+  "version": "1.4.1",
+  "browsers": ["Microsoft Edge"],
+  "platforms": ["Windows", "macOS", "Linux"],
+  "store": { "label": "Get it for Microsoft Edge", "url": "" },
+  "youtube": "dGDVJ72jYjw",
+  "intro": "Most dark mode extensions simply invert the page. That turns photos into negatives, makes colours look wrong and leaves text hard to read. Smart Dark reads each page's own styles and re-maps every colour by what it is used for: backgrounds become calm dark surfaces, text gets readable contrast, borders become subtle lines and brand colours keep their character.",
+  "features": [
+    { "icon": "layers", "title": "Old and new sites", "text": "Modern web apps with CSS variables, shadow DOM and CSS-in-JS, and 20-year-old pages with tables and font colours." },
+    { "icon": "zap", "title": "No white flash", "text": "Pages are dark from the very first frame, even while they are still loading." },
+    { "icon": "image", "title": "Smart images", "text": "Dark logos become visible, glaring white pictures are gently dimmed and photos keep their real colours." },
+    { "icon": "cursor", "title": "Fix anything in one click", "text": "Right-click any element and keep it original, make it dark or invert it. Remembered for the whole site." },
+    { "icon": "sliders", "title": "Your look", "text": "Darkness, text brightness, image dimming and tone, for all sites or a different look per site." },
+    { "icon": "clock", "title": "Schedule", "text": "Always on, follow your system's dark mode, or set hours, with warmer colours at night." }
+  ],
+  "screenshots": [
+    { "src": "1-readable.webp", "alt": "Wikipedia shown half original, half in Smart Dark", "caption": "Every colour is re-mapped by its role. Nothing is inverted." },
+    { "src": "2-old-sites.webp", "alt": "Hacker News before and after Smart Dark", "caption": "Old websites look right too." },
+    { "src": "3-fix-element.webp", "alt": "The Fix an element picker on a Wikipedia photo", "caption": "Fix any element in one click." },
+    { "src": "4-panel.webp", "alt": "The Smart Dark settings panel over a dark page", "caption": "Your look, per site or everywhere." }
+  ],
+  "shortcuts": [
+    { "action": "Open the panel", "win": "Alt+Shift+S", "mac": "⌥⇧S" },
+    { "action": "Turn dark mode on or off for this site", "win": "Alt+Shift+D", "mac": "⌥⇧D" },
+    { "action": "Fix an element on this page", "win": "Alt+Shift+F", "mac": "⌥⇧F" }
+  ],
+  "privacy": [
+    "Collects nothing: no analytics, no tracking, no accounts, no servers.",
+    "Settings stay in your browser; a small local cache expires after 30 days.",
+    "Re-downloads of page styles carry no cookies and no page address."
+  ],
+  "faq": [
+    { "q": "Why doesn't it work on the New Tab page or edge:// pages?", "a": "Edge does not let any extension change its own pages or the Add-ons store. For those, turn on Edge's dark theme: Settings → Appearance → Overall appearance → Dark." },
+    { "q": "A site was already dark and Smart Dark left it alone. Can I force it?", "a": "Yes. Open the panel and choose <b>Always dark</b> for that site." },
+    { "q": "Something on a page looks wrong. What can I do?", "a": "Right-click it (Control-click on a Mac) and choose <b>Fix this element</b>. If a whole site looks wrong, email me the address and I'll look at it." },
+    { "q": "Why does it need access to all websites?", "a": "To read each page's styles and re-colour them. Nothing is sent anywhere; see the privacy policy for the details." }
+  ]
+}
