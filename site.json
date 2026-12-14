@@ -5,8 +5,26 @@
   "url": "https://speedywpm.github.io",
   "email": "ernestaszimus@gmail.com",
   "values": [
-    { "icon": "shield", "title": "Private by default", "text": "No analytics, no tracking, no accounts. Your browsing stays on your device." },
-    { "icon": "spark", "title": "Free to use", "text": "No ads, no paywalls, no upsells inside the extension." },
-    { "icon": "check", "title": "Built carefully", "text": "Tested on real sites, old and new, on Windows, macOS and Linux." }
+    {
+      "icon": "shield",
+      "title": "Private by default",
+      "text": "No analytics, no tracking, no accounts. Your browsing stays on your device."
+    },
+    {
+      "icon": "spark",
+      "title": "Free to use",
+      "text": "No ads, no paywalls, no upsells inside the extension."
+    },
+    {
+      "icon": "check",
+      "title": "Built carefully",
+      "text": "Tested on real sites, old and new, on Windows, macOS and Linux."
+    }
+  ],
+  "swapWords": [
+    "careful",
+    "private",
+    "quiet",
+    "free"
   ]
 }

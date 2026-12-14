@@ -2,127 +2,266 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Smart Dark – Dark mode that stays readable · speedywpm</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Dark · speedywpm</title>
 <meta name="description" content="Comfortable, readable dark mode for old and new websites. Re-colours every element by its role instead of inverting the page.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0c111d">
 <link rel="canonical" href="https://speedywpm.github.io/smart-dark/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../theme/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../theme/style.css">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Smart Dark – Dark mode that stays readable · speedywpm">
+<meta property="og:title" content="Smart Dark · speedywpm">
 <meta property="og:description" content="Comfortable, readable dark mode for old and new websites. Re-colours every element by its role instead of inverting the page.">
 <meta property="og:url" content="https://speedywpm.github.io/smart-dark/">
 <meta property="og:image" content="https://speedywpm.github.io/smart-dark/assets/social.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preload" href="../theme/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../theme/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+<script src="../theme/site.js" defer></script>
 </head>
 <body style="--accent:#7f56d9">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap">
-  <a class="brand" href="../"><img src="../favicon.svg" alt="" width="28" height="28">speedywpm</a>
-  <nav class="nav" aria-label="Main">
-    <a href="../#extensions">Extensions</a>
-    <a href="../support/">Support</a>
-  </nav>
-</div></header>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand hit" href="../" aria-label="speedywpm home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="url(#bm)"/><path d="M16 7.5c.5 3.9 3 6.4 6.9 6.9-3.9.5-6.4 3-6.9 6.9-.5-3.9-3-6.4-6.9-6.9 3.9-.5 6.4-3 6.9-6.9z" fill="#fff"/><circle cx="23.4" cy="22.6" r="1.6" fill="#fff" opacity=".7"/><defs><linearGradient id="bm" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#9e77ed"/><stop offset="1" stop-color="#53389e"/></linearGradient></defs></svg><span>speedywpm</span></a>
+    <nav class="nav" aria-label="Main">
+      <details class="menu" data-menu>
+        <summary class="nav-link hit">Extensions <svg class="i chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="menu-panel" role="menu">
+          <a class="menu-item" role="menuitem" href="../smart-dark/" aria-current="page">
+            <img src="../smart-dark/assets/logo.png" alt="" width="36" height="36">
+            <span><b>Smart Dark</b><small>Dark mode that stays readable</small></span>
+          </a>
+          <span class="menu-item is-soon" aria-disabled="true">
+            <span class="soon-dot" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span><b>More on the way</b><small>New extensions land here first</small></span>
+          </span>
+        </div>
+      </details>
+      <a class="nav-link hit" href="../support/">Support</a>
+      <a class="btn small primary nav-cta" href="../smart-dark/">Get Smart Dark</a>
+    </nav>
+  </div>
+</header>
 <main id="main">
 
-<section class="hero"><div class="wrap">
-  <img class="app-icon" src="assets/logo.png" alt="Smart Dark logo" width="112" height="112">
-  <h1>Smart Dark</h1>
-  <p class="lead">Dark mode that stays readable</p>
-  <div class="actions"><span class="btn primary" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-4.5-7.8"/><path d="M21 12c0 3-3 5-6.5 5S9 15 9 12.5 11 9 14 9s4.5 1.5 4.5 3.5"/></svg>Coming soon to Edge Add-ons</span><a class="btn" href="#video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8L7 4z" fill="currentColor" stroke="none"/></svg>Watch the video</a></div>
-  <p class="meta">Free · Version 1.4.1 · Windows, macOS, Linux</p>
-</div></section>
-
-<section><div class="wrap">
-  <div class="video" id="video">
-    <img src="assets/video-poster.jpg" alt="" loading="lazy">
-    <button type="button" aria-label="Play the Smart Dark video (opens YouTube)"><span class="play"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16l13-8L7 4z" fill="currentColor" stroke="none"/></svg></span></button>
-    <span class="note">Plays from YouTube</span>
+<section class="hero hero-ext">
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero-inner">
+    <div class="icon3d" data-tilt="icon" aria-hidden="true">
+      <span class="icon3d-floor"></span>
+      <span class="icon3d-tile"><img src="assets/logo.png" alt="" width="128" height="128"><span class="glint"></span></span>
+    </div>
+    <h1 class="display" data-split>Smart Dark</h1>
+    <p class="lede" data-reveal>Dark mode that stays readable</p>
+    <div class="actions" data-reveal data-hero-actions>
+      <span class="btn primary large" aria-disabled="true"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h14l-1 11.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 19.5L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="shimmer">Coming soon to Edge Add-ons</span></span>
+      <a class="btn large" href="#video"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor"/></svg>Watch the video</a>
+    </div>
+    <div class="meta" data-reveal>
+      <span>Free · Version 1.4.1</span>
+      <span class="avatars sm" aria-hidden="true"><span class="avatar small" data-name="Windows"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.2"/><rect x="13" y="4" width="7" height="7" rx="1.2"/><rect x="4" y="13" width="7" height="7" rx="1.2"/><rect x="13" y="13" width="7" height="7" rx="1.2"/></svg></span><span class="avatar small" data-name="macOS"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></svg></span><span class="avatar small" data-name="Linux"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 7l5 5-5 5"/><path d="M12 17h7"/></svg></span></span>
+      <span>Windows, macOS, Linux</span>
+    </div>
   </div>
-</div></section>
-<script>
-  // Click-to-load: nothing is loaded from YouTube until you press play.
-  document.querySelector('#video button').addEventListener('click', function () {
-    var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/dGDVJ72jYjw?autoplay=1&rel=0&modestbranding=1';
-    f.title = "Smart Dark video";
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.allowFullscreen = true;
-    var v = document.getElementById('video'); v.innerHTML = ''; v.appendChild(f);
-  });
-</script>
-<section><div class="wrap"><p class="prose center">Most dark mode extensions simply invert the page. That turns photos into negatives, makes colours look wrong and leaves text hard to read. Smart Dark reads each page's own styles and re-maps every colour by what it is used for: backgrounds become calm dark surfaces, text gets readable contrast, borders become subtle lines and brand colours keep their character.</p></div></section>
+</section>
 
-<section id="features"><div class="wrap">
-  <div class="section-head"><h2>Features</h2></div>
+<section class="wrap stats" aria-label="Smart Dark in numbers">
+  
+  <div class="stat" data-reveal>
+    <b class="num" data-count="0" data-suffix="">0</b>
+    <span>trackers, ads or analytics</span>
+  </div>
+  <div class="stat" data-reveal>
+    <b class="num" data-count="30" data-suffix=" days">30 days</b>
+    <span>until the local cache forgets a site</span>
+  </div>
+  <div class="stat" data-reveal>
+    <b class="num" data-count="3" data-suffix="">3</b>
+    <span>platforms: Windows, macOS and Linux</span>
+  </div>
+  <div class="stat" data-reveal>
+    <b class="num" data-count="79" data-suffix="">79</b>
+    <span>automated checks before every release</span>
+  </div>
+</section>
+
+<section class="section wrap" id="video">
+  <div class="video frame skel" data-video="dGDVJ72jYjw">
+    <img src="assets/video-poster.jpg" alt="" width="1280" height="720" decoding="async">
+    <button class="play hit" type="button" aria-label="Play the Smart Dark video (loads YouTube)"><span class="icon-swap" aria-hidden="true"><svg class="i a" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor"/></svg><svg class="i b" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c.7 5.1 3.9 8.3 9 9-5.1.7-8.3 3.9-9 9-.7-5.1-3.9-8.3-9-9 5.1-.7 8.3-3.9 9-9z"/></svg></span></button>
+    <span class="video-note">Plays from YouTube</span>
+    <span class="video-ai"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c.7 5.1 3.9 8.3 9 9-5.1.7-8.3 3.9-9 9-.7-5.1-3.9-8.3-9-9 5.1-.7 8.3-3.9 9-9z"/></svg>Contains AI-generated material</span>
+    <noscript><a class="btn" href="https://youtu.be/dGDVJ72jYjw">Watch on YouTube</a></noscript>
+  </div>
+</section>
+<section class="section wrap narrow">
+  <p class="intro" data-split>Most dark mode extensions simply invert the page. That turns photos into negatives, makes colours look wrong and leaves text hard to read. Smart Dark reads each page's own styles and re-maps every colour by what it is used for: backgrounds become calm dark surfaces, text gets readable contrast, borders become subtle lines and brand colours keep their character.</p>
+</section>
+<section class="section wrap">
+  <div class="section-head"><h2 data-split>Features</h2></div>
   <div class="grid cols-3">
-    <div class="card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></div><h3>Old and new sites</h3><p>Modern web apps with CSS variables, shadow DOM and CSS-in-JS, and 20-year-old pages with tables and font colours.</p></div>
-    <div class="card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>No white flash</h3><p>Pages are dark from the very first frame, even while they are still loading.</p></div>
-    <div class="card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></div><h3>Smart images</h3><p>Dark logos become visible, glaring white pictures are gently dimmed and photos keep their real colours.</p></div>
-    <div class="card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 4 7 17 2.5-7.5L21 11 4 4z"/></svg></div><h3>Fix anything in one click</h3><p>Right-click any element and keep it original, make it dark or invert it. Remembered for the whole site.</p></div>
-    <div class="card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div><h3>Your look</h3><p>Darkness, text brightness, image dimming and tone, for all sites or a different look per site.</p></div>
-    <div class="card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Schedule</h3><p>Always on, follow your system's dark mode, or set hours, with warmer colours at night.</p></div>
+    
+    <div class="card feature" data-reveal style="--d:0">
+      <span class="feature-icon"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path class="lift" d="M3 13l9 5 9-5"/></svg></span>
+      <h3>Old and new sites</h3>
+      <p>Modern web apps with CSS variables, shadow DOM and CSS-in-JS, and 20-year-old pages with tables and font colours.</p>
+    </div>
+    <div class="card feature" data-reveal style="--d:1">
+      <span class="feature-icon"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2.5L4.5 13.5H12l-1 8 8.5-11H12l1-8z"/></svg></span>
+      <h3>No white flash</h3>
+      <p>Pages are dark from the very first frame, even while they are still loading.</p>
+    </div>
+    <div class="card feature" data-reveal style="--d:2">
+      <span class="feature-icon"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle class="sun" cx="9" cy="10" r="1.8"/><path d="M21 15.5l-5-5L6 20"/></svg></span>
+      <h3>Smart images</h3>
+      <p>Dark logos become visible, glaring white pictures are gently dimmed and photos keep their real colours.</p>
+    </div>
+    <div class="card feature" data-reveal style="--d:0">
+      <span class="feature-icon"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3.5l14 6.2-6.1 1.8-1.8 6.1L5 3.5z"/><path d="M13 13l5.5 5.5"/></svg></span>
+      <h3>Fix anything in one click</h3>
+      <p>Right-click any element and keep it original, make it dark or invert it. Remembered for the whole site.</p>
+    </div>
+    <div class="card feature" data-reveal style="--d:1">
+      <span class="feature-icon"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
+      <h3>Your look</h3>
+      <p>Darkness, text brightness, image dimming and tone, for all sites or a different look per site.</p>
+    </div>
+    <div class="card feature" data-reveal style="--d:2">
+      <span class="feature-icon"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="hand" d="M12 7v5l3 2"/></svg></span>
+      <h3>Schedule</h3>
+      <p>Always on, follow your system's dark mode, or set hours, with warmer colours at night.</p>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section id="screenshots"><div class="wrap">
-  <div class="section-head"><h2>See it in action</h2></div>
-  <div class="shots">
-    <figure class="shot"><img src="assets/1-readable.webp" alt="Wikipedia shown half original, half in Smart Dark" width="1280" height="800" loading="lazy"><figcaption>Every colour is re-mapped by its role. Nothing is inverted.</figcaption></figure>
-    <figure class="shot"><img src="assets/2-old-sites.webp" alt="Hacker News before and after Smart Dark" width="1280" height="800" loading="lazy"><figcaption>Old websites look right too.</figcaption></figure>
-    <figure class="shot"><img src="assets/3-fix-element.webp" alt="The Fix an element picker on a Wikipedia photo" width="1280" height="800" loading="lazy"><figcaption>Fix any element in one click.</figcaption></figure>
-    <figure class="shot"><img src="assets/4-panel.webp" alt="The Smart Dark settings panel over a dark page" width="1280" height="800" loading="lazy"><figcaption>Your look, per site or everywhere.</figcaption></figure>
+<section class="section wrap" id="screenshots">
+  <div class="section-head">
+    <h2 data-split>See it in action</h2>
+    <p data-reveal><span class="on-fine">Hover to fan the cards, click to flip through them.</span><span class="on-touch">Swipe or tap the arrows to flip through them.</span></p>
   </div>
-</div></section>
-<section><div class="wrap">
-  <div class="section-head"><h2>Keyboard shortcuts</h2><p>Change them any time at <code>edge://extensions/shortcuts</code>.</p></div>
-  <table class="table">
-    <thead><tr><th>Action</th><th>Windows / Linux</th><th>macOS</th></tr></thead>
-    <tbody>
-      <tr><td>Open the panel</td><td><kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>S</kbd></td><td><kbd>⌥⇧S</kbd></td></tr>
-      <tr><td>Turn dark mode on or off for this site</td><td><kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>D</kbd></td><td><kbd>⌥⇧D</kbd></td></tr>
-      <tr><td>Fix an element on this page</td><td><kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>F</kbd></td><td><kbd>⌥⇧F</kbd></td></tr>
-    </tbody>
-  </table>
-</div></section>
-<section id="privacy"><div class="wrap">
-  <div class="grid cols-2" style="align-items:center">
-    <div><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h2>Private by design</h2><p style="margin-top:12px;color:var(--text-3)">The full details are in the <a href="privacy/">privacy policy</a>.</p></div>
-    <ul class="checklist">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span>Collects nothing: no analytics, no tracking, no accounts, no servers.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span>Settings stay in your browser; a small local cache expires after 30 days.</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg><span>Re-downloads of page styles carry no cookies and no page address.</span></li>
-    </ul>
+  <div class="stack" data-stack>
+    <div class="stack-cards">
+      
+      <figure class="stack-card" style="--pos:0" data-caption="Every colour is re-mapped by its role. Nothing is inverted.">
+        <div class="skel frame-inner"><img src="assets/1-readable.webp" alt="Wikipedia shown half original, half in Smart Dark" width="1280" height="800" decoding="async"></div>
+        <figcaption>Every colour is re-mapped by its role. Nothing is inverted.</figcaption>
+      </figure>
+      <figure class="stack-card" style="--pos:1" data-caption="Old websites look right too.">
+        <div class="skel frame-inner"><img src="assets/2-old-sites.webp" alt="Hacker News before and after Smart Dark" width="1280" height="800" decoding="async" loading="lazy"></div>
+        <figcaption>Old websites look right too.</figcaption>
+      </figure>
+      <figure class="stack-card" style="--pos:2" data-caption="Fix any element in one click.">
+        <div class="skel frame-inner"><img src="assets/3-fix-element.webp" alt="The Fix an element picker on a Wikipedia photo" width="1280" height="800" decoding="async" loading="lazy"></div>
+        <figcaption>Fix any element in one click.</figcaption>
+      </figure>
+      <figure class="stack-card" style="--pos:3" data-caption="Your look, per site or everywhere.">
+        <div class="skel frame-inner"><img src="assets/4-panel.webp" alt="The Smart Dark settings panel over a dark page" width="1280" height="800" decoding="async" loading="lazy"></div>
+        <figcaption>Your look, per site or everywhere.</figcaption>
+      </figure>
+    </div>
+    <div class="stack-ui">
+      <button class="icon-btn hit" type="button" data-prev aria-label="Previous screenshot"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      <p class="stack-caption" aria-live="polite"><span class="swap-word">Every colour is re-mapped by its role. Nothing is inverted.</span></p>
+      <button class="icon-btn hit" type="button" data-next aria-label="Next screenshot"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section><div class="wrap">
-  <div class="section-head"><h2>Questions</h2></div>
+<section class="section wrap">
+  <div class="section-head">
+    <h2 data-split>Keyboard shortcuts</h2>
+    <p data-reveal>Change them any time at <code>edge://extensions/shortcuts</code>.</p>
+  </div>
+  <div class="table-wrap masked-x" data-reveal>
+    <table class="table">
+      <thead><tr><th scope="col">Action</th><th scope="col">Windows / Linux</th><th scope="col">macOS</th></tr></thead>
+      <tbody><tr><td>Open the panel</td><td><span class="keys"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>S</kbd></span></td><td><span class="keys"><kbd>⌥⇧S</kbd></span></td></tr><tr><td>Turn dark mode on or off for this site</td><td><span class="keys"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>D</kbd></span></td><td><span class="keys"><kbd>⌥⇧D</kbd></span></td></tr><tr><td>Fix an element on this page</td><td><span class="keys"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>F</kbd></span></td><td><span class="keys"><kbd>⌥⇧F</kbd></span></td></tr></tbody>
+    </table>
+  </div>
+</section>
+<section class="section wrap">
+  <div class="privacy-band card">
+    <div>
+      <span class="feature-icon"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8-7.5 9.5-4.3-1.5-7.5-4.9-7.5-9.5V6L12 3z"/><path class="draw" d="M8.8 12.2l2.2 2.2 4.3-4.4"/></svg></span>
+      <h2 data-split>Private by design</h2>
+      <p>The full details are in the <a href="privacy/">privacy policy</a>.</p>
+    </div>
+    <ul class="checklist" data-reveal><li style="--d:0"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="draw" d="M8 12.3l2.7 2.7L16 9.7"/></svg><span>Collects nothing: no analytics, no tracking, no accounts, no servers.</span></li><li style="--d:1"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="draw" d="M8 12.3l2.7 2.7L16 9.7"/></svg><span>Settings stay in your browser; a small local cache expires after 30 days.</span></li><li style="--d:2"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="draw" d="M8 12.3l2.7 2.7L16 9.7"/></svg><span>Re-downloads of page styles carry no cookies and no page address.</span></li></ul>
+  </div>
+</section>
+
+<section class="section wrap narrow">
+  <div class="section-head"><h2 data-split>Questions</h2></div>
   <div class="faq">
-    <details><summary>Why doesn't it work on the New Tab page or edge:// pages?</summary><p>Edge does not let any extension change its own pages or the Add-ons store. For those, turn on Edge's dark theme: Settings → Appearance → Overall appearance → Dark.</p></details>
-    <details><summary>A site was already dark and Smart Dark left it alone. Can I force it?</summary><p>Yes. Open the panel and choose <b>Always dark</b> for that site.</p></details>
-    <details><summary>Something on a page looks wrong. What can I do?</summary><p>Right-click it (Control-click on a Mac) and choose <b>Fix this element</b>. If a whole site looks wrong, email me the address and I'll look at it.</p></details>
-    <details><summary>Why does it need access to all websites?</summary><p>To read each page's styles and re-colour them. Nothing is sent anywhere; see the privacy policy for the details.</p></details>
+    <details name="faq" data-reveal>
+      <summary><span>Something on a page looks wrong. What can I do?</span><span class="pm" aria-hidden="true"><i></i><i></i></span></summary>
+      <div class="answer"><p>Right-click it (Control-click on a Mac) and choose <b>Fix this element</b>. If a whole site looks wrong, email me the address and I'll look at it.</p></div>
+    </details>
+    <details name="faq" data-reveal>
+      <summary><span>Why doesn't it work on the New Tab page or edge:// pages?</span><span class="pm" aria-hidden="true"><i></i><i></i></span></summary>
+      <div class="answer"><p>Edge does not let any extension change its own pages or the Add-ons store. For those, turn on Edge's dark theme: Settings → Appearance → Overall appearance → Dark.</p></div>
+    </details>
+    <details name="faq" data-reveal>
+      <summary><span>A site was already dark and Smart Dark left it alone. Can I force it?</span><span class="pm" aria-hidden="true"><i></i><i></i></span></summary>
+      <div class="answer"><p>Yes. Open the panel and choose <b>Always dark</b> for that site.</p></div>
+    </details>
+    <details name="faq" data-reveal>
+      <summary><span>Why does it need access to all websites?</span><span class="pm" aria-hidden="true"><i></i><i></i></span></summary>
+      <div class="answer"><p>To read each page's styles and re-colour them. Nothing is sent anywhere; see the privacy policy for the details.</p></div>
+    </details>
   </div>
-</div></section>
-<section><div class="wrap">
+</section>
+<section class="section wrap">
+  <div class="love card" data-reveal>
+    <div>
+      <h2>Enjoying Smart Dark?</h2>
+      <p>Tap the heart. It stays on this device; nothing is sent anywhere.</p>
+    </div>
+    <div class="love-actions">
+      <button class="like hit" type="button" data-like="smart-dark" aria-pressed="false">
+        <span class="like-icon"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.2-9.1C1.7 7.8 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.3 3.3 4.2 6.4C19.5 15.4 12 20 12 20z"/></svg></span><span class="like-label"><span class="swap-word">Like</span></span>
+      </button>
+      <div class="goo" data-goo>
+        <div class="goo-blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="goo-actions">
+          <button class="goo-btn hit" type="button" data-share="copy" aria-label="Copy link to this page" style="--a:-90deg"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg></button>
+          <button class="goo-btn hit" type="button" data-share="native" aria-label="Share" style="--a:-135deg"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v6.5A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V12"/></svg></button>
+          <a class="goo-btn hit" data-share="mail" aria-label="Email this page to a friend" style="--a:-180deg" href="mailto:?subject=Smart%20Dark&amp;body=Dark%20mode%20that%20stays%20readable%3A%20https%3A%2F%2Fspeedywpm.github.io%2Fsmart-dark%2F"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></a>
+          <button class="goo-toggle hit" type="button" aria-expanded="false" aria-label="Share Smart Dark"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section wrap">
   <div class="callout">
-    <div><h2>Need help with Smart Dark?</h2><p>Questions, bugs or a site that looks wrong: email me and I'll take a look.</p></div>
-    <a class="btn primary" href="mailto:ernestaszimus@gmail.com?subject=Smart%20Dark%20support"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>ernestaszimus@gmail.com</a>
+    <div>
+      <h2>Need help with Smart Dark?</h2>
+      <p>Questions, bugs or a site that looks wrong: write to me and I'll take a look.</p>
+    </div>
+    <a class="btn primary large" href="../support/?ext=smart-dark"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>Contact support</a>
   </div>
-</div></section>
+</section>
 </main>
-<footer class="site-footer"><div class="wrap">
-  <span>© 2026 speedywpm. All rights reserved.</span>
-  <nav aria-label="Footer">
-    <a href="../smart-dark/">Smart Dark</a><a href="../smart-dark/privacy/">Smart Dark privacy</a>
-    <a href="../support/">Support</a>
-    <a href="mailto:ernestaszimus@gmail.com">ernestaszimus@gmail.com</a>
-  </nav>
-</div></footer>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>© 2026 speedywpm. All rights reserved.</p>
+    <nav aria-label="Footer">
+      <a href="../smart-dark/">Smart Dark</a><a href="../smart-dark/privacy/">Smart Dark privacy</a>
+      <a href="../support/">Support</a>
+      <button class="link-btn" type="button" data-copy="ernestaszimus@gmail.com" data-copy-label="Email address">ernestaszimus@gmail.com</button>
+    </nav>
+  </div>
+</footer>
+
+<div class="sticky-cta" data-sticky aria-hidden="true">
+  <img src="assets/logo.png" alt="" width="36" height="36"><span><b>Smart Dark</b><small>Free · Windows, macOS, Linux</small></span>
+  <span class="btn primary" aria-disabled="true"><svg class="i" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h14l-1 11.5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 19.5L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="shimmer">Coming soon to Edge Add-ons</span></span>
+</div>
+<div class="toasts" aria-live="polite" aria-atomic="false"></div>
+<svg class="defs" width="0" height="0" aria-hidden="true"><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -10" result="g"/><feComposite in="SourceGraphic" in2="g" operator="atop"/></filter></svg>
 </body>
 </html>
