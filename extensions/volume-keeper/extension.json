@@ -1,0 +1,135 @@
+{
+  "slug": "volume-keeper",
+  "name": "Volume Keeper",
+  "tagline": "Every site keeps its volume",
+  "summary": "Remembers the volume you set for each site, boosts quiet tabs up to 600% and mutes every tab in one click.",
+  "accent": "#7f56d9",
+  "version": "1.0.0",
+  "browsers": [
+    "Microsoft Edge"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "store": {
+    "label": "Get it for Microsoft Edge",
+    "url": ""
+  },
+  "youtube": "",
+  "intro": "You turn a site down, close the tab, and the next time you open it, it is blasting at full volume again. Volume Keeper fixes that. Set a volume once and every tab on that site keeps it, today and tomorrow. Quiet podcasts can go up to 600%, and one button mutes every tab when you need silence.",
+  "stats": [
+    {
+      "value": 600,
+      "suffix": "%",
+      "label": "maximum boost, with a limiter"
+    },
+    {
+      "value": 1,
+      "label": "click to mute every tab"
+    },
+    {
+      "value": 0,
+      "label": "network requests: nothing leaves your device"
+    },
+    {
+      "value": 46,
+      "label": "automated checks before every release"
+    }
+  ],
+  "features": [
+    {
+      "icon": "pin",
+      "title": "Every site keeps its volume",
+      "text": "Set it once. Close the tab, reopen it tomorrow: it starts at the volume you picked."
+    },
+    {
+      "icon": "volume",
+      "title": "Boost up to 600%",
+      "text": "Quiet podcasts and videos, made loud enough. A built-in limiter keeps loud audio clean."
+    },
+    {
+      "icon": "volumeX",
+      "title": "Mute all tabs",
+      "text": "One button at the top of the panel, or Alt+Shift+M. Click again and they all come back."
+    },
+    {
+      "icon": "list",
+      "title": "Playing now",
+      "text": "Every tab making sound, with its volume and a mute button. One click jumps to it."
+    },
+    {
+      "icon": "sliders",
+      "title": "Quick levels",
+      "text": "A big slider with 50%, 100%, 200% and 300% buttons, and the volume on the toolbar icon."
+    },
+    {
+      "icon": "shield",
+      "title": "Private",
+      "text": "No accounts, no tracking. Volumes are kept only in your browser; forget any site any time."
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "1-remembered.webp",
+      "alt": "A radio site at 60% with the Volume Keeper panel listing saved sites",
+      "caption": "Every site keeps its volume."
+    },
+    {
+      "src": "2-boost.webp",
+      "alt": "A podcast site boosted to 300% in the Volume Keeper panel",
+      "caption": "Boost quiet tabs up to 600%."
+    },
+    {
+      "src": "3-mute-all.webp",
+      "alt": "The Unmute all button after every tab was muted",
+      "caption": "Mute every tab in one click."
+    },
+    {
+      "src": "4-private.webp",
+      "alt": "Privacy summary next to the Volume Keeper panel",
+      "caption": "Nothing leaves your device."
+    }
+  ],
+  "shortcuts": [
+    {
+      "action": "Open the panel",
+      "win": "Alt+Shift+V",
+      "mac": "⌥⇧V"
+    },
+    {
+      "action": "Mute or unmute all tabs",
+      "win": "Alt+Shift+M",
+      "mac": "⌥⇧M"
+    },
+    {
+      "action": "Turn this site up or down by 10%",
+      "win": "Set your own",
+      "mac": "Set your own"
+    }
+  ],
+  "privacy": [
+    "Collects nothing and makes no network requests: no analytics, no accounts, no servers.",
+    "Saved volumes stay in your browser, at most 500 sites; forget any of them from the panel.",
+    "The page script only changes volume; it never reads page text, forms or history."
+  ],
+  "faq": [
+    {
+      "q": "A video won't go above 100%. Why?",
+      "a": "A few protected videos (some films with copy protection) and players embedded from another site can only be turned down. The panel tells you when that happens."
+    },
+    {
+      "q": "The boost doesn't start straight away.",
+      "a": "Browsers only allow louder-than-normal sound after you have clicked the page once. Click anywhere on it and the boost starts; the panel reminds you."
+    },
+    {
+      "q": "Does a saved volume apply to the whole site?",
+      "a": "Yes: every tab on that site, for example every YouTube video. Set it back to 100% and the site is forgotten."
+    },
+    {
+      "q": "Why does it need access to all websites?",
+      "a": "To set the volume of the audio and video on whichever site you are using. It changes volume only; nothing is read or sent anywhere."
+    }
+  ]
+}

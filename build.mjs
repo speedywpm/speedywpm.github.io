@@ -56,6 +56,10 @@ const ICON = {
   spark: '<path d="M12 3c.7 5.1 3.9 8.3 9 9-5.1.7-8.3 3.9-9 9-.7-5.1-3.9-8.3-9-9 5.1-.7 8.3-3.9 9-9z"/>',
   check: '<path class="draw" d="M5 12.5l4.5 4.5L19 7.5"/>',
   layers: '<path d="M12 3l9 5-9 5-9-5 9-5z"/><path class="lift" d="M3 13l9 5 9-5"/>',
+  volume: '<path d="M11 5L6 9H3v6h3l5 4V5z"/><path class="lift" d="M15.5 8.5a5 5 0 010 7M18.5 5.5a9 9 0 010 13"/>',
+  volumeX: '<path d="M11 5L6 9H3v6h3l5 4V5z"/><path class="draw" d="M22 9l-6 6M16 9l6 6"/>',
+  pin: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle class="sun" cx="12" cy="9.5" r="2.4"/>',
+  list: '<path d="M8 6h13M8 12h13M8 18h13"/><path class="draw" d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>',
   zap: '<path d="M13 2.5L4.5 13.5H12l-1 8 8.5-11H12l1-8z"/>',
   image: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><circle class="sun" cx="9" cy="10" r="1.8"/><path d="M21 15.5l-5-5L6 20"/>',
   cursor: '<path d="M5 3.5l14 6.2-6.1 1.8-1.8 6.1L5 3.5z"/><path d="M13 13l5.5 5.5"/>',
@@ -103,7 +107,7 @@ function page({ rel, title, description, body, accent, image, nav, sticky = '' }
   const fullTitle = title ? `${title} · ${site.name}` : `${site.name} · ${site.tagline}`;
   const style = hexOk(accent) ? ` style="--accent:${accent}"` : '';
   const cur = (key) => (nav === key ? ' aria-current="page"' : '');
-  const first = exts[0];
+  const first = exts.find((e) => e.slug === nav) || exts[0];   // the header button follows the page
   const menuItems = exts.map((e) => `
           <a class="menu-item" role="menuitem" href="${up}${e.slug}/"${cur(e.slug)}>
             <img src="${up}${e.slug}/assets/logo.png" alt="" width="36" height="36">
@@ -250,7 +254,9 @@ function homePage() {
 /* ---------------------------------------------------------------- extension */
 function extensionPage(e) {
   const rel = `${e.slug}/index.html`;
-  const kbd = (k) => k.includes('+') ? k.split('+').map((x) => `<kbd>${esc(x)}</kbd>`).join('') : `<kbd>${esc(k)}</kbd>`;
+  // "Alt+Shift+V" -> three keys; "⌥⇧V" -> one key; plain words ("Set your own") stay text.
+  const kbd = (k) => /\s/.test(k) && !k.includes('+') ? `<span class="muted">${esc(k)}</span>`
+    : k.includes('+') ? k.split('+').map((x) => `<kbd>${esc(x)}</kbd>`).join('') : `<kbd>${esc(k)}</kbd>`;
   const stats = (e.stats || []).length ? `
 <section class="wrap stats" aria-label="${esc(e.name)} in numbers">
   ${e.stats.map((s) => `

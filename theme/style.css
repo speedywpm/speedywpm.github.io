@@ -822,3 +822,5 @@ details[open] .pm i + i { rotate: 0deg; opacity: 0; }
 /* Hints that depend on the pointer. */
 .on-touch { display: none; }
 @media (hover: none), (pointer: coarse) { .on-fine { display: none; } .on-touch { display: inline; } }
+
+.keys .muted { color: var(--text-3, oklch(69% .02 266)); font-size: .875rem; }
